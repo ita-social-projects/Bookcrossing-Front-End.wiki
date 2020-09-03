@@ -19,11 +19,11 @@ You need an account so you can create a pipeline, duh.
 
 * Add Environment Variables as listed below: 
 
-> AZURE_WA_PASSWORD = {Password from Azure App Service -> Deployment Center -> Deployment Credentials }
+> AZURE_WA_PASSWORD = {Password from [Azure App Service](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure) }
 
-> AZURE_WA_SITE = {Git Clone URL from Azure App Service -> Deployment Center -> Deployment Credentials but only part between https:// **and** .scm }
+> AZURE_WA_SITE = {Git Clone URL from [Azure App Service](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure) but only part between https:// **and** .scm }
 
-> AZURE_WA_USERNAME = {Username from Azure App Service -> Deployment Center -> Deployment Credentials but put \ before $ sign}
+> AZURE_WA_USERNAME = {Username from [Azure App Service](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-deploy-front-end-to-Azure) but put \ before $ sign}
 
 4. Step four - enjoy the view
 
