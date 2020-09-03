@@ -45,7 +45,7 @@ Here we are going to choose how we want our application be deployed to App Servi
 * After choose _App Service build service_
 * Press _Finish_
 
-4. Step four - Deploy your application manually (Skip if you need CI/CD pipeline (insert link here) )
+4. Step four - Deploy your application manually (Skip if you need [CI/CD pipeline](https://github.com/ita-social-projects/Bookcrossing-Front-End/wiki/How-to-configure-Travis-CI-pipeline-for-front-end) )
 
 First we will start by getting credentials and Git Clone URL, you will need them to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
 
