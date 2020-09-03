@@ -58,7 +58,7 @@ First we will start by getting credentials and Git Clone URL, you will need them
 * Run _**git push origin master**_ command 
 * Input username and password you got from Deployment Center
 
-4. Step five - Change CORS policy (If you have back-end deployed)
+4. Step five - Change CORS policy (If you have [back-end deployed](https://github.com/ita-social-projects/Bookcrossing-Back-End/wiki/How-to-deploy-back-end-to-Azure))
 
 So if you don't change this your front-end wouldn't be able to connect to back-end and vice versa.
 
