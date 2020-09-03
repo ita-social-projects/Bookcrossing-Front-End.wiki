@@ -2,11 +2,13 @@ Here you can find step-by-step guidance on how to deploy front-end to Microsoft 
 
 1. Step one - create account on Azure
 
+You need an account so you can create, delete or manage resources in Azure.
+
 * Basically you go to this [link](https://signup.azure.com/) and follow the next steps
 
 2. Step two - create Azure App Service
 
-So after you logged into the Azure you need to have a place where you will deploy your application. This place called Azure App Service and basically it creates a virtual machine to host your application and will be fully managed by Azure itself. Only thing you need to do is to create and define what framework you use and some extra variables.
+So after you logged into the Azure you need to have a place where you will deploy your application. This place called Azure App Service and basically it creates a virtual machine to host your application and will be fully managed by Azure itself. Only thing you need to do is to create and define what framework you use and some extra stuff.
 
 * Go to App Services (Can be located on the top bar and if not search for it)
 * Press _Add_ button
@@ -35,6 +37,8 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 3. Step three - Configure deployment
 
+Here we are going to choose how we want our application be deployed to App Service.
+
 * Go to your new App Service
 * Press the _Deployment Center_ button under Deployment
 * Next choose _Local Git_ under Continuous Deployment (CI / CD)
@@ -43,7 +47,7 @@ So after you logged into the Azure you need to have a place where you will deplo
 
 4. Step four - Deploy your application manually (Skip if you need CI/CD pipeline (insert link here) )
 
-First we gonna start by getting credentials and Git Clone URL, you will need them to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
+First we will start by getting credentials and Git Clone URL, you will need them to deploy your application. They can be found in Deployment Center -> Deployment Credentials.
 
 * Clone front-end repository on your local machine using _**git clone https://github.com/ita-social-projects/Bookcrossing-Front-End.git**_ command
 * Change the apiUrl to **new** back-end url inside /src/environments/environment.prod.ts file (Optional)
@@ -55,6 +59,8 @@ First we gonna start by getting credentials and Git Clone URL, you will need the
 * Input username and password you got from Deployment Center
 
 4. Step five - Change CORS policy (If you have back-end deployed)
+
+So if you don't change this your front-end wouldn't be able to connect to back-end and vice versa.
 
 * Go to your new App Service
 * Press the _CORS_ button under API
